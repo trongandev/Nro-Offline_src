@@ -11006,7 +11006,7 @@ public class Panel : IActionListener, IChatable
     private void paintToolInfoMod(mGraphics g)
     {
         mFont.tahoma_7b_white.drawString(g, "Phiên bản mod " + MainMod.VersionMod, 60, 20, mFont.LEFT, mFont.tahoma_7b_dark);
-        mFont.tahoma_7_white.drawString(g, "cuong dep zai", 60, 30, mFont.LEFT, mFont.number_gray);
+        mFont.tahoma_7_white.drawString(g, "an dep zai", 60, 30, mFont.LEFT, mFont.number_gray);
     }
 
     private void setTabMod()

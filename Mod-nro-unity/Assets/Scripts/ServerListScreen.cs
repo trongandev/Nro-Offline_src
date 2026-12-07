@@ -31,8 +31,8 @@ public class ServerListScreen : mScreen, IActionListener
 
 	private int lY;
 
-public static string smartPhoneVN = "MAD:127.0.0.1:14445:0:0:0,0,0";
-public static string javaVN = "MAD:127.0.0.1:14445:0:0:0,0,0";
+public static string smartPhoneVN = "MINDX:127.0.0.1:14445:0:0:0,0,0";
+public static string javaVN = "MINDX:127.0.0.1:14445:0:0:0,0,0";
 
   
 

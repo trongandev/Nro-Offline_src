@@ -837,7 +837,7 @@ namespace Mod.CuongLe
     			ModProCuongLe.ShowMenu();
     			break;
     		case 100:
-    			Application.OpenURL("https://www.facebook.com/cuongle1002/");
+    			Application.OpenURL("https://www.facebook.com/trongandev/");
     			break;
     		case 103:
     			Application.OpenURL("https://electroheavenvn.github.io/DataNRO/TeaMobi/");
@@ -1121,7 +1121,7 @@ namespace Mod.CuongLe
     		MyVector myVector = new MyVector();
     		myVector.addElement(new Command("Auto Point", getInstance(), 7, null));
     		myVector.addElement(new Command("Auto Chat", getInstance(), 6, null));
-    		myVector.addElement(new Command("Facebook Cường Lê", getInstance(), 100, null));
+    		myVector.addElement(new Command("Facebook", getInstance(), 100, null));
     		myVector.addElement(new Command("Web xem id vật phẩm", getInstance(), 103, null));
     		GameCanvas.menu.startAt(myVector, 3);
     	}
@@ -1200,7 +1200,7 @@ namespace Mod.CuongLe
     		account = "";
     		listFlagColor = new List<Color>();
     		listCharsInMap = new List<Char>();
-    		string_0 = "https://www.facebook.com/cuongle1002/";
+    		string_0 = "https://www.facebook.com/trongandev/";
     		pathfile = "Data/LoadMap.ini";
     		resetLoadMapFile = "F|-1";
     		thongBao = true;
