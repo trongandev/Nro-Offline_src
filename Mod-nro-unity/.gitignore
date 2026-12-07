@@ -1,0 +1,35 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+
+# Asset / Data exports not needed for build
+*.apk
+*.aab
+*.exe
+
+# IDE settings
+.vs/
+*.csproj
+*.sln
+*.user
+*.suo
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.iml
+
+# OS-specific
+.DS_Store
+Thumbs.db

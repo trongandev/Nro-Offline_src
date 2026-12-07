@@ -1,0 +1,19 @@
+# Server & unrelated files in root
+src.zip
+sql.zip
+mad.sql
+data/
+dist/
+lib/
+dragon.php
+dragon.py
+run_dragon.py
+dragon_decode_byte.txt
+key.txt
+images/
+icon/
+*.jar
+*.apk
+*.zip
+*.rar
+
